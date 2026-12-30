@@ -377,6 +377,7 @@
 <rect x="926.0" y="238" width="12" height="12" rx="2"/>
 <rect x="926.0" y="254" width="12" height="12" rx="2"/>
 <rect x="926.0" y="270" width="12" height="12" rx="2"/>
+<rect x="926.0" y="286" width="12" height="12" rx="2"/>
 </g>
 
 
@@ -476,5 +477,5 @@
 <path id="sp0" d="M678.0 111.0L679.3 114.7L683.0 116.0L679.3 117.3L678.0 121.0L676.7 117.3L673.0 116.0L676.7 114.7z" fill="#f5c518"/>
 <path id="sp1" d="M720.0 99.0L721.3 102.7L725.0 104.0L721.3 105.3L720.0 109.0L718.7 105.3L715.0 104.0L718.7 102.7z" fill="#f5c518"/>
 <path id="sp2" d="M716.0 125.0L717.3 128.7L721.0 130.0L717.3 131.3L716.0 135.0L714.7 131.3L711.0 130.0L714.7 128.7z" fill="#f5c518"/>
-<text x="94.0" y="386" font-size="15"><tspan class="d">&gt; </tspan><tspan class="v">2,748 contributions</tspan><tspan class="t"> abducted from the last year </tspan><tspan class="cur">█</tspan></text>
+<text x="94.0" y="386" font-size="15"><tspan class="d">&gt; </tspan><tspan class="v">2,753 contributions</tspan><tspan class="t"> abducted from the last year </tspan><tspan class="cur">█</tspan></text>
 </svg>
